@@ -1,53 +1,50 @@
 <!DOCTYPE html>
-<html lang="ar" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mostafa Ahmed | Data & BI Analyst</title>
+<meta name="description" content="Mostafa Ahmed, Data, BI and Supply Chain Analyst. Power BI dashboards for sales, inventory, procurement, logistics and export performance.">
+<meta name="theme-color" content="#071c16">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mostafa Ahmed | Data & BI Analyst">
+<meta property="og:description" content="Power BI dashboards that turn supply chain data into clear business decisions.">
+<meta property="og:url" content="https://mostafaahmed-data.github.io/https-mostafaahmed.github.io/">
+<meta property="og:image" content="https://mostafaahmed-data.github.io/https-mostafaahmed.github.io/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
 <style>
 /* ==========================================
    RESET & GLOBAL
 ========================================== */
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
+*{margin:0;padding:0;box-sizing:border-box;}
 
-html{
-    scroll-behavior:smooth;
-}
+html{scroll-behavior:smooth;}
 
 body{
-    font-family:Arial,Helvetica,sans-serif;
-    background:#071c16;
-    color:#f4f4f4;
-    line-height:1.8;
+font-family:'Inter',Arial,Helvetica,sans-serif;
+background:#071c16;
+color:#f4f4f4;
+line-height:1.8;
+-webkit-font-smoothing:antialiased;
 }
 
-img{
-    max-width:100%;
-    display:block;
-}
+h1,h2,h3,h4{font-family:'Poppins','Inter',Arial,sans-serif;line-height:1.25;}
 
-video{
-    max-width:100%;
-    display:block;
-}
+img,video{max-width:100%;height:auto;display:block;}
 
-a{
-    text-decoration:none;
-}
+video{width:100%;background:#04120e;}
 
-section{
-    padding:90px 8%;
-}
+a{text-decoration:none;}
 
-.container{
-    width:min(1300px,100%);
-    margin:auto;
-}
+section{padding:90px 8%;scroll-margin-top:80px;}
+
+.container{width:min(1300px,100%);margin:auto;}
 
 /* ==========================================
    COLORS
@@ -55,6 +52,7 @@ section{
 
 :root{
 --gold:#d8a94b;
+--gold2:#f0c977;
 --green:#123d30;
 --green2:#0b2c22;
 --green3:#174a3a;
@@ -69,50 +67,36 @@ section{
 ========================================== */
 
 nav{
-position:fixed;
-top:0;
-left:0;
-width:100%;
-padding:18px 8%;
-display:flex;
-justify-content:space-between;
-align-items:center;
+position:fixed;top:0;left:0;width:100%;
+padding:12px 8%;
+display:flex;justify-content:space-between;align-items:center;
 background:rgba(7,28,22,.95);
 backdrop-filter:blur(15px);
 border-bottom:1px solid rgba(255,255,255,.08);
 z-index:999;
 }
 
-.logo{
-display:flex;
-align-items:center;
-gap:15px;
+.logo{display:flex;align-items:center;gap:12px;color:#fff;}
+
+.logo img{height:48px;width:auto;transition:.4s;}
+
+.logo img:hover{transform:rotate(-5deg) scale(1.08);}
+
+.logo span{font-family:'Poppins',sans-serif;font-weight:600;font-size:20px;color:#fff;letter-spacing:.3px;}
+
+nav ul{display:flex;gap:32px;list-style:none;}
+
+nav ul li a{color:#fff;font-size:15px;font-weight:500;transition:.3s;}
+
+nav ul li a:hover{color:var(--gold);}
+
+.menu-btn{
+display:none;
+background:none;border:1px solid rgba(255,255,255,.2);
+border-radius:8px;padding:8px 10px;cursor:pointer;
 }
 
-.logo img{
-width:80px;
-transition:.4s;
-}
-
-.logo img:hover{
-transform:rotate(-5deg) scale(1.08);
-}
-
-nav ul{
-display:flex;
-gap:35px;
-list-style:none;
-}
-
-nav ul li a{
-color:white;
-font-size:15px;
-transition:.3s;
-}
-
-nav ul li a:hover{
-color:var(--gold);
-}
+.menu-btn span{display:block;width:22px;height:2px;background:#fff;margin:4px 0;transition:.3s;}
 
 /* ==========================================
    HERO
@@ -120,389 +104,259 @@ color:var(--gold);
 
 .hero{
 min-height:100vh;
-display:flex;
-align-items:center;
-justify-content:center;
+display:flex;align-items:center;justify-content:center;
 text-align:center;
-background:
-radial-gradient(circle at top,
-#174a3a 0%,
-#071c16 60%);
-padding-top:100px;
+background:radial-gradient(circle at top,#174a3a 0%,#071c16 60%);
+padding-top:110px;
 }
 
-.hero-content{
-max-width:900px;
+.hero-content{max-width:920px;}
+
+.hero-badge{
+width:280px;height:280px;
+margin:0 auto 18px;
+border-radius:50%;
+display:flex;align-items:center;justify-content:center;
+background:radial-gradient(circle,rgba(46,120,94,.55) 0%,rgba(23,74,58,.35) 45%,rgba(7,28,22,0) 72%);
 }
 
 .hero-logo{
-width:300px;
-margin:auto;
-margin-bottom:35px;
-filter:drop-shadow(0 20px 40px rgba(0,0,0,.45));
+width:210px;
+filter:drop-shadow(0 18px 32px rgba(0,0,0,.45));
 transition:.4s;
 }
 
-.hero-logo:hover{
-transform:scale(1.05);
+.hero-logo:hover{transform:scale(1.05);}
+
+.hero-tagline{
+font-size:13px;letter-spacing:3.5px;text-transform:uppercase;
+color:var(--gold);margin-bottom:28px;font-weight:500;
 }
 
-.hero h1{
-font-size:65px;
-margin-bottom:10px;
-color:white;
+.hero h1{font-size:62px;margin-bottom:8px;color:#fff;font-weight:700;}
+
+.hero h2{font-family:'Inter',sans-serif;font-size:24px;font-weight:500;color:var(--gold);margin-bottom:22px;}
+
+.hero p{max-width:760px;margin:auto;font-size:18px;color:#cfcfcf;}
+
+.hero-buttons{margin-top:36px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap;}
+
+.btn{padding:14px 34px;border-radius:8px;font-weight:600;transition:.35s;}
+
+.btn-primary{background:var(--gold);color:#071c16;}
+
+.btn-primary:hover{transform:translateY(-5px);box-shadow:0 15px 35px rgba(0,0,0,.35);}
+
+.btn-outline{border:2px solid var(--gold);color:#fff;}
+
+.btn-outline:hover{background:var(--gold);color:#071c16;}
+
+.hero-stats{
+margin-top:55px;
+display:grid;grid-template-columns:repeat(4,1fr);
+border:1px solid rgba(255,255,255,.08);
+border-radius:15px;
+background:rgba(11,44,34,.7);
+overflow:hidden;
 }
 
-.hero h2{
-font-size:27px;
-font-weight:400;
-color:var(--gold);
-margin-bottom:25px;
-}
+.hero-stat{padding:22px 10px;border-right:1px solid rgba(255,255,255,.08);}
 
-.hero p{
-max-width:760px;
-margin:auto;
-font-size:19px;
-color:#cfcfcf;
-}
+.hero-stat:last-child{border-right:none;}
 
-.hero-buttons{
-margin-top:40px;
-display:flex;
-justify-content:center;
-gap:20px;
-flex-wrap:wrap;
-}
+.hero-stat strong{display:block;font-family:'Poppins',sans-serif;font-size:36px;color:var(--gold);line-height:1.2;}
 
-.btn{
-padding:14px 35px;
-border-radius:8px;
-font-weight:bold;
-transition:.35s;
-}
-
-.btn-primary{
-background:var(--gold);
-color:#071c16;
-}
-
-.btn-primary:hover{
-transform:translateY(-5px);
-box-shadow:0 15px 35px rgba(0,0,0,.35);
-}
-
-.btn-outline{
-border:2px solid var(--gold);
-color:white;
-}
-
-.btn-outline:hover{
-background:var(--gold);
-color:#071c16;
-}
+.hero-stat span{font-size:14px;color:#ddd;}
 
 /* ==========================================
    SECTION TITLES
 ========================================== */
 
-.section-title{
+.eyebrow{
 text-align:center;
-font-size:42px;
 color:var(--gold);
-margin-bottom:20px;
+font-size:13px;font-weight:600;
+letter-spacing:3px;text-transform:uppercase;
+margin-bottom:8px;opacity:.85;
 }
 
-.section-description{
-max-width:900px;
-margin:auto;
-text-align:center;
-font-size:18px;
-color:#c9c9c9;
-}
+.section-title{text-align:center;font-size:40px;color:var(--gold);margin-bottom:20px;}
+
+.section-description{max-width:900px;margin:auto;text-align:center;font-size:18px;color:#c9c9c9;}
 
 /* ==========================================
    ABOUT SECTION
 ========================================== */
 
-.about{
-background:#0a261e;
-}
+.about{background:#0a261e;}
 
-.about-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:25px;
-margin-top:60px;
-}
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;margin-top:60px;}
 
 .about-card{
-background:var(--card);
-padding:35px;
-border-radius:15px;
-border:1px solid rgba(255,255,255,.08);
-transition:.35s;
+background:var(--card);padding:35px;border-radius:15px;
+border:1px solid rgba(255,255,255,.08);transition:.35s;
 }
 
-.about-card:hover{
-transform:translateY(-10px);
-border-color:var(--gold);
-box-shadow:0 20px 40px rgba(0,0,0,.35);
-}
+.about-card:hover{transform:translateY(-10px);border-color:var(--gold);box-shadow:0 20px 40px rgba(0,0,0,.35);}
 
-.about-card h3{
-color:var(--gold);
-margin-bottom:15px;
-font-size:22px;
-}
+.about-card h3{color:var(--gold);margin-bottom:15px;font-size:21px;}
 
-.about-card p{
-color:#d0d0d0;
-}
+.about-card p{color:#d0d0d0;}
 
 /* ==========================================
-   STATS
+   PROJECTS OVERVIEW
 ========================================== */
 
-.stats{
-background:#071c16;
+.projects-overview{background:#071c16;}
+
+.overview-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px;margin-top:55px;}
+
+.overview-card{
+display:flex;flex-direction:column;
+background:var(--card);border-radius:15px;overflow:hidden;
+border:1px solid rgba(255,255,255,.08);transition:.35s;color:#fff;
 }
 
-.stats-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:30px;
-margin-top:60px;
-}
+.overview-card:hover{transform:translateY(-10px);border-color:var(--gold);box-shadow:0 20px 40px rgba(0,0,0,.35);}
 
-.stat-card{
-background:var(--green2);
-padding:40px;
-text-align:center;
-border-radius:15px;
-transition:.35s;
-border:1px solid rgba(255,255,255,.08);
-}
+.overview-card img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top left;border-bottom:1px solid rgba(255,255,255,.08);}
 
-.stat-card:hover{
-transform:scale(1.05);
-border-color:var(--gold);
-}
+.overview-body{padding:24px;display:flex;flex-direction:column;gap:8px;flex:1;}
 
-.stat-card h2{
-font-size:48px;
-color:var(--gold);
-margin-bottom:10px;
-}
+.overview-num{color:var(--gold);font-size:12px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;}
 
-.stat-card p{
-font-size:18px;
-color:#ddd;
-}
+.overview-body h3{font-size:19px;color:#fff;}
+
+.overview-body p{color:#cfcfcf;font-size:15px;line-height:1.65;flex:1;}
+
+.overview-link{color:var(--gold);font-weight:600;font-size:14px;margin-top:6px;}
 
 /* ==========================================
    PROJECTS
 ========================================== */
 
-.project{
-background:#0a261e;
-}
+.project{background:#0a261e;}
+
+.project:nth-of-type(even){background:#08211a;}
 
 .project-card{
-background:var(--card);
-border-radius:18px;
-overflow:hidden;
-margin-top:70px;
-box-shadow:0 20px 45px rgba(0,0,0,.35);
+background:var(--card);border-radius:18px;overflow:hidden;
+margin-top:40px;box-shadow:0 20px 45px rgba(0,0,0,.35);
+border-left:4px solid var(--gold);
 }
 
-.project-image{
-overflow:hidden;
-}
+.project-info{padding:34px 40px;}
 
-.project-image img{
-transition:.5s;
-}
-
-.project-image:hover img{
-transform:scale(1.03);
-}
-
-.project-info{
-padding:40px;
-}
-
-.project-info h2{
-color:var(--gold);
-font-size:35px;
-margin-bottom:20px;
-}
-
-.project-info h4{
-margin-top:30px;
-margin-bottom:10px;
-color:white;
-font-size:22px;
-}
-
-.project-info p{
-color:#d6d6d6;
-margin-bottom:15px;
-}
+.project-info p{color:#d6d6d6;font-size:18px;}
 
 .dashboard{
-margin-top:60px;
-background:#123d30;
-border-radius:15px;
-overflow:hidden;
+margin-top:60px;background:#123d30;border-radius:15px;overflow:hidden;
 border:1px solid rgba(255,255,255,.08);
 }
 
-.dashboard img{
-transition:.4s;
-}
+.dashboard img{transition:.4s;width:100%;}
 
-.dashboard:hover img{
-transform:scale(1.02);
-}
+.dashboard:hover img{transform:scale(1.02);}
 
-.dashboard-info{
-padding:35px;
-}
+.dashboard-info{padding:35px;}
 
-.dashboard-info h3{
-color:var(--gold);
-margin-bottom:15px;
-font-size:28px;
-}
+.dashboard-info h3{color:var(--gold);margin-bottom:15px;font-size:26px;}
 
-.dashboard-info p{
-color:#d8d8d8;
-}
+.dashboard-info p{color:#d8d8d8;margin-bottom:12px;}
+
+.dashboard-info p:last-child{margin-bottom:0;}
 
 /* ==========================================
    TOOLS
 ========================================== */
 
-.tools{
-margin-top:40px;
-display:flex;
-flex-wrap:wrap;
-gap:15px;
-}
+.tools{margin-top:40px;display:flex;flex-wrap:wrap;gap:12px;}
 
 .tools span{
-background:#123d30;
-padding:12px 22px;
-border-radius:25px;
-border:1px solid #27644f;
-transition:.3s;
+background:#123d30;padding:10px 20px;border-radius:25px;
+border:1px solid #27644f;transition:.3s;font-size:15px;
 }
 
-.tools span:hover{
-background:var(--gold);
-color:#071c16;
-}
+.tools span:hover{background:var(--gold);color:#071c16;}
+
+.skills{background:#071c16;}
+
+.skills .tools{justify-content:center;}
 
 /* ==========================================
    CONTACT
 ========================================== */
 
-.contact{
-background:#0a261e;
-text-align:center;
-}
+.contact{background:#0a261e;text-align:center;}
 
-.contact-box{
-margin-top:50px;
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-gap:25px;
-text-align:left;
-}
+.contact-box{margin-top:50px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px;}
 
 .contact-card{
-background:var(--card);
-border:1px solid rgba(255,255,255,.08);
-border-radius:15px;
-padding:35px 25px;
-display:flex;
-flex-direction:column;
-align-items:center;
-text-align:center;
-gap:8px;
-transition:.35s;
-color:white;
+background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:15px;
+padding:35px 25px;display:flex;flex-direction:column;align-items:center;text-align:center;
+gap:8px;transition:.35s;color:#fff;
 }
 
-.contact-card:hover{
-transform:translateY(-10px);
-border-color:var(--gold);
-box-shadow:0 20px 40px rgba(0,0,0,.35);
-}
+.contact-card:hover{transform:translateY(-10px);border-color:var(--gold);box-shadow:0 20px 40px rgba(0,0,0,.35);}
 
 .contact-icon{
-font-size:34px;
-margin-bottom:5px;
+width:56px;height:56px;border-radius:50%;
+display:flex;align-items:center;justify-content:center;
+background:rgba(216,169,75,.12);border:1px solid rgba(216,169,75,.35);
+color:var(--gold);margin-bottom:8px;
 }
 
-.contact-label{
-color:var(--gold);
-font-size:13px;
-font-weight:bold;
-letter-spacing:1.5px;
-text-transform:uppercase;
-}
+.contact-icon svg{width:24px;height:24px;}
 
-.contact-value{
-color:#e6e6e6;
-font-size:17px;
-word-break:break-word;
-}
+.contact-label{color:var(--gold);font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;}
+
+.contact-value{color:#e6e6e6;font-size:17px;word-break:break-word;}
 
 /* ==========================================
    FOOTER
 ========================================== */
 
-footer{
-padding:35px;
-background:#04120e;
-text-align:center;
-color:#9d9d9d;
-font-size:15px;
-}
+footer{padding:35px;background:#04120e;text-align:center;color:#9d9d9d;font-size:15px;}
+
+footer a{color:var(--gold);font-weight:500;}
 
 /* ==========================================
    RESPONSIVE
 ========================================== */
 
 @media(max-width:900px){
-.hero h1{
-font-size:45px;
-}
-.hero h2{
-font-size:22px;
-}
-.hero-logo{
-width:220px;
-}
-nav{
-flex-direction:column;
-gap:20px;
-}
+nav{padding:10px 22px;}
+.menu-btn{display:block;}
 nav ul{
-flex-wrap:wrap;
-justify-content:center;
+display:none;
+position:absolute;top:100%;left:0;width:100%;
+flex-direction:column;gap:0;
+background:rgba(7,28,22,.98);
+border-bottom:1px solid rgba(255,255,255,.08);
 }
-.project-info{
-padding:25px;
+nav.open ul{display:flex;}
+nav ul li a{display:block;padding:14px 22px;border-top:1px solid rgba(255,255,255,.06);}
+.hero h1{font-size:42px;}
+.hero h2{font-size:19px;}
+.hero p{font-size:16px;}
+.hero-badge{width:220px;height:220px;}
+.hero-logo{width:165px;}
+.hero-stats{grid-template-columns:repeat(2,1fr);}
+.hero-stat:nth-child(2){border-right:none;}
+.hero-stat:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.08);}
+.section-title{font-size:31px;}
+.project-info{padding:25px;}
+.project-info p{font-size:16px;}
+.dashboard-info{padding:25px;}
+.dashboard-info h3{font-size:22px;}
+section{padding:70px 22px;}
 }
-.dashboard-info{
-padding:25px;
-}
-section{
-padding:70px 25px;
-}
+
+@media(max-width:420px){
+.logo span{font-size:17px;}
+.logo img{height:40px;}
+.hero h1{font-size:36px;}
+.hero-stat strong{font-size:30px;}
 }
 </style>
 </head>
@@ -512,15 +366,19 @@ padding:70px 25px;
      NAVIGATION
 ========================================== -->
 
-<nav>
-    <div class="logo">
-        <img src="logo.png.png" alt="Mostafa Ahmed Logo">
-        <h2 style="color:#ffffff;">Mostafa Ahmed</h2>
-    </div>
+<nav id="nav">
+    <a href="#home" class="logo">
+        <img src="assets/logo-mark.webp" alt="Mostafa Ahmed Logo" width="684" height="588">
+        <span>Mostafa Ahmed</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+    </button>
     <ul>
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
     </ul>
 </nav>
@@ -531,7 +389,10 @@ padding:70px 25px;
 
 <section class="hero" id="home">
     <div class="hero-content">
-        <img src="logo.png.png" class="hero-logo" alt="Mostafa Ahmed Logo">
+        <div class="hero-badge">
+            <img src="assets/logo-mark.webp" class="hero-logo" alt="Mostafa Ahmed Logo" width="684" height="588" fetchpriority="high">
+        </div>
+        <p class="hero-tagline">Driven by Data. Powered by Supply Chain.</p>
         <h1>Mostafa Ahmed</h1>
         <h2>Data Analyst | BI Analyst | Supply Chain Analyst</h2>
         <p>
@@ -543,7 +404,13 @@ padding:70px 25px;
         </p>
         <div class="hero-buttons">
             <a href="#projects" class="btn btn-primary">View Projects</a>
-            <a href="https://www.linkedin.com/in/mostafa-ahmed-37a47924a/" target="_blank" class="btn btn-outline">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/mostafa-ahmed-37a47924a/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+        </div>
+        <div class="hero-stats">
+            <div class="hero-stat"><strong>4</strong><span>Power BI Projects</span></div>
+            <div class="hero-stat"><strong>11</strong><span>Interactive Dashboards</span></div>
+            <div class="hero-stat"><strong>3</strong><span>Years Supply Chain Experience</span></div>
+            <div class="hero-stat"><strong>50+</strong><span>KPIs Developed</span></div>
         </div>
     </div>
 </section>
@@ -610,29 +477,57 @@ to support business decisions.
 </section>
 
 <!-- ==========================================
-     STATISTICS
+     PROJECTS OVERVIEW
 ========================================== -->
 
-<section class="stats">
+<section class="projects-overview" id="projects">
 <div class="container">
-<h2 class="section-title">Portfolio Highlights</h2>
-<div class="stats-grid">
-<div class="stat-card">
-<h2>4</h2>
-<p>Power BI Projects</p>
+<h2 class="section-title">Projects</h2>
+<p class="section-description">
+Four end-to-end Power BI projects covering sales, inventory, procurement,
+logistics, and export performance. Pick one to jump straight to it.
+</p>
+
+<div class="overview-grid">
+<a href="#project-1" class="overview-card">
+<img src="assets/sales-performance.webp" alt="AgriLink Animal Nutrition dashboard" width="1600" height="946" loading="lazy" decoding="async">
+<div class="overview-body">
+<span class="overview-num">Featured · 01</span>
+<h3>AgriLink Animal Nutrition</h3>
+<p>Sales, inventory, procurement, and supplier performance in one Power BI solution.</p>
+<span class="overview-link">3 dashboards →</span>
 </div>
-<div class="stat-card">
-<h2>11</h2>
-<p>Interactive Dashboards</p>
+</a>
+
+<a href="#project-2" class="overview-card">
+<img src="assets/inventory-analysis-3-years.webp" alt="Sales & Growth Analytics dashboard" width="1600" height="900" loading="lazy" decoding="async">
+<div class="overview-body">
+<span class="overview-num">Project 02</span>
+<h3>Sales & Growth Analytics</h3>
+<p>Three years of sales, customers, and products compared to time purchasing decisions.</p>
+<span class="overview-link">2 dashboards →</span>
 </div>
-<div class="stat-card">
-<h2>3</h2>
-<p>Years Supply Chain Experience</p>
+</a>
+
+<a href="#project-3" class="overview-card">
+<img src="assets/supply-chain-overview.webp" alt="DataCo Supply Chain dashboard" width="1338" height="757" loading="lazy" decoding="async">
+<div class="overview-body">
+<span class="overview-num">Project 03</span>
+<h3>DataCo Supply Chain & Logistics</h3>
+<p>Global supply chain analysis across five markets that exposed hidden profit and delivery issues.</p>
+<span class="overview-link">2 dashboards + live demo →</span>
 </div>
-<div class="stat-card">
-<h2>50+</h2>
-<p>KPIs Developed</p>
+</a>
+
+<a href="#project-4" class="overview-card">
+<img src="assets/executive-overview.webp" alt="Export Performance Intelligence dashboard" width="1157" height="751" loading="lazy" decoding="async">
+<div class="overview-body">
+<span class="overview-num">Project 04</span>
+<h3>Export Performance Intelligence</h3>
+<p>10,000 shipments across 13 export markets turned into one decision-ready view.</p>
+<span class="overview-link">4 pages + 2 live demos →</span>
 </div>
+</a>
 </div>
 </div>
 </section>
@@ -641,13 +536,13 @@ to support business decisions.
      PROJECT 01
 ========================================== -->
 
-<section class="project" id="projects">
+<section class="project" id="project-1">
 <div class="container">
-<h2 class="section-title">Featured Project</h2>
+<p class="eyebrow">Featured Project · 01</p>
+<h2 class="section-title">AgriLink Animal Nutrition</h2>
 
 <div class="project-card">
 <div class="project-info">
-<h2>AgriLink Animal Nutrition</h2>
 <p>
 An end-to-end Business Intelligence solution developed using
 Power BI to monitor Sales, Inventory, Procurement,
@@ -696,7 +591,7 @@ and enabled proactive inventory management.
 </div>
 
 <div class="dashboard">
-<img src="sales-performance.png.png" alt="Sales Dashboard">
+<img src="assets/sales-performance.webp" alt="Sales Dashboard" width="1600" height="946" loading="lazy" decoding="async">
 <div class="dashboard-info">
 <h3>Sales Performance Dashboard</h3>
 <p>
@@ -718,7 +613,7 @@ and seasonal demand trends.
 </div>
 
 <div class="dashboard">
-<img src="inventory-control.png.png" alt="Inventory Dashboard">
+<img src="assets/inventory-control.webp" alt="Inventory Dashboard" width="1600" height="955" loading="lazy" decoding="async">
 <div class="dashboard-info">
 <h3>Inventory Control Dashboard</h3>
 <p>
@@ -739,7 +634,7 @@ reducing stockout risks while avoiding unnecessary overstock.
 </div>
 
 <div class="dashboard">
-<img src="suppliers-procurement.png.png" alt="Procurement Dashboard">
+<img src="assets/suppliers-procurement.webp" alt="Procurement Dashboard" width="1600" height="951" loading="lazy" decoding="async">
 <div class="dashboard-info">
 <h3>Import, Procurement & Supplier Dashboard</h3>
 <p>
@@ -777,13 +672,13 @@ and procurement progress.
      PROJECT 02
 ========================================== -->
 
-<section class="project">
+<section class="project" id="project-2">
 <div class="container">
-<h2 class="section-title">Project 02</h2>
+<p class="eyebrow">Project 02</p>
+<h2 class="section-title">Sales & Growth Analytics (2024–2026)</h2>
 
 <div class="project-card">
 <div class="project-info">
-<h2>Sales & Growth Analytics (2024–2026)</h2>
 <p>
 A Business Intelligence solution developed to analyze
 three years of sales performance.
@@ -831,7 +726,7 @@ and better anticipate purchasing needs to avoid running out of stock.
 </div>
 
 <div class="dashboard">
-<img src="sales-analysis-3-years.png.png" alt="Sales Performance Dashboard">
+<img src="assets/sales-analysis-3-years.webp" alt="Sales Performance Dashboard" width="1358" height="1159" loading="lazy" decoding="async">
 <div class="dashboard-info">
 <h3>Sales Performance Dashboard</h3>
 <p>
@@ -855,7 +750,7 @@ in stock during their peak selling months.
 </div>
 
 <div class="dashboard">
-<img src="inventory-analysis-3-years.png.png" alt="Sales Growth & Trends Dashboard">
+<img src="assets/inventory-analysis-3-years.webp" alt="Sales Growth & Trends Dashboard" width="1600" height="900" loading="lazy" decoding="async">
 <div class="dashboard-info">
 <h3>Sales Growth & Trends Dashboard</h3>
 <p>
@@ -894,13 +789,13 @@ with solid historical trends.
      PROJECT 03
 ========================================== -->
 
-<section class="project">
+<section class="project" id="project-3">
 <div class="container">
-<h2 class="section-title">Project 03</h2>
+<p class="eyebrow">Project 03</p>
+<h2 class="section-title">DataCo Supply Chain & Logistics Analysis</h2>
 
 <div class="project-card">
 <div class="project-info">
-<h2>DataCo Supply Chain & Logistics Analysis</h2>
 <p>
 A two-page Business Intelligence solution analyzing global supply chain
 and logistics performance using DataCo's dataset (2015–2018),
@@ -955,7 +850,7 @@ and shipping strategy.
 </div>
 
 <div class="dashboard">
-<img src="supply-chain-overview.png.jpg" alt="Supply Chain & Logistics Overview">
+<img src="assets/supply-chain-overview.webp" alt="Supply Chain & Logistics Overview" width="1338" height="757" loading="lazy" decoding="async">
 <div class="dashboard-info">
 <h3>Supply Chain & Logistics Overview</h3>
 <p>
@@ -977,7 +872,7 @@ and falling orders first became visible.
 </div>
 
 <div class="dashboard">
-<img src="logistic-process.png.jpg" alt="Logistic Process Dashboard">
+<img src="assets/logistic-process.webp" alt="Logistic Process Dashboard" width="1333" height="747" loading="lazy" decoding="async">
 <div class="dashboard-info">
 <h3>Logistic Process Dashboard</h3>
 <p>
@@ -1000,7 +895,7 @@ and that delivery delays were systemic rather than tied to any one region.
 </div>
 
 <div class="dashboard">
-<video controls playsinline preload="metadata">
+<video controls playsinline preload="none" poster="assets/logistic-process-demo-poster.jpg">
 <source src="logistic-process-demo.mp4.mp4" type="video/mp4">
 </video>
 <div class="dashboard-info">
@@ -1031,13 +926,13 @@ and map in real time.
      PROJECT 04
 ========================================== -->
 
-<section class="project">
+<section class="project" id="project-4">
 <div class="container">
-<h2 class="section-title">Project 04</h2>
+<p class="eyebrow">Project 04</p>
+<h2 class="section-title">Export Performance Intelligence Dashboard</h2>
 
 <div class="project-card">
 <div class="project-info">
-<h2>Export Performance Intelligence Dashboard</h2>
 <p>
 A multi-page Power BI dashboard built on a simulated enterprise dataset —
 10,000 shipments,
@@ -1093,7 +988,7 @@ turning scattered reports into a single, decision-ready view.
 </div>
 
 <div class="dashboard">
-<img src="executive-overview.jpg" alt="Executive Overview Dashboard">
+<img src="assets/executive-overview.webp" alt="Executive Overview Dashboard" width="1157" height="751" loading="lazy" decoding="async">
 <div class="dashboard-info">
 <h3>Executive Overview</h3>
 <p>
@@ -1119,7 +1014,7 @@ made visible in one glance.
 </div>
 
 <div class="dashboard">
-<img src="customer-account-performance.jpg" alt="Customer & Account Performance Dashboard">
+<img src="assets/customer-account-performance.webp" alt="Customer & Account Performance Dashboard" width="1166" height="748" loading="lazy" decoding="async">
 <div class="dashboard-info">
 <h3>Customer & Account Performance</h3>
 <p>
@@ -1148,7 +1043,7 @@ out of $256M in outstanding receivables across the portfolio.
 </div>
 
 <div class="dashboard">
-<video controls playsinline preload="metadata">
+<video controls playsinline preload="none" poster="assets/export-tower-demo-poster.jpg">
 <source src="export-tower-demo.mp4" type="video/mp4">
 </video>
 <div class="dashboard-info">
@@ -1164,7 +1059,7 @@ and Customer & Account Performance pages.
 </div>
 
 <div class="dashboard">
-<img src="commercial-performance.jpg" alt="Commercial Performance Dashboard">
+<img src="assets/commercial-performance.webp" alt="Commercial Performance Dashboard" width="1510" height="757" loading="lazy" decoding="async">
 <div class="dashboard-info">
 <h3>Commercial Performance</h3>
 <p>
@@ -1191,7 +1086,7 @@ the reader to interpret a table alone.
 </div>
 
 <div class="dashboard">
-<video controls playsinline preload="metadata">
+<video controls playsinline preload="none" poster="assets/customer-account-demo-poster.jpg">
 <source src="customer-account-demo.mp4" type="video/mp4">
 </video>
 <div class="dashboard-info">
@@ -1209,7 +1104,7 @@ and the contribution matrix in real time.
 </div>
 
 <div class="dashboard">
-<img src="logistics-control-tower.jpg" alt="Logistics Control Tower Dashboard">
+<img src="assets/logistics-control-tower.webp" alt="Logistics Control Tower Dashboard" width="1342" height="752" loading="lazy" decoding="async">
 <div class="dashboard-info">
 <h3>Logistics Control Tower</h3>
 <p>
@@ -1301,19 +1196,19 @@ Feel free to contact me.
 
 <div class="contact-box">
 <a href="mailto:ma2959774@gmail.com" class="contact-card">
-<span class="contact-icon">📧</span>
+<span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
 <span class="contact-label">Email</span>
 <span class="contact-value">ma2959774@gmail.com</span>
 </a>
 
 <a href="tel:+201201988728" class="contact-card">
-<span class="contact-icon">📱</span>
+<span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
 <span class="contact-label">Phone</span>
 <span class="contact-value">+20 120 198 8728</span>
 </a>
 
-<a href="https://www.linkedin.com/in/mostafa-ahmed-37a47924a/" target="_blank" class="contact-card">
-<span class="contact-icon">💼</span>
+<a href="https://www.linkedin.com/in/mostafa-ahmed-37a47924a/" target="_blank" rel="noopener" class="contact-card">
+<span class="contact-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></span>
 <span class="contact-label">LinkedIn</span>
 <span class="contact-value">Mostafa Ahmed</span>
 </a>
@@ -1328,7 +1223,21 @@ Feel free to contact me.
 <footer>
 <p>© 2026 Mostafa Ahmed</p>
 <p>Data Analyst • BI Analyst • Supply Chain Analyst</p>
+<p><a href="#home">Back to top ↑</a></p>
 </footer>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav'), btn=document.getElementById('menuBtn');
+  btn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded',open);
+  });
+  nav.querySelectorAll('ul a').forEach(function(a){
+    a.addEventListener('click',function(){nav.classList.remove('open');btn.setAttribute('aria-expanded',false);});
+  });
+})();
+</script>
 
 </body>
 </html>
